@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 rules_version = '2';
 
 service cloud.firestore {
@@ -12,3 +13,19 @@ match /{document=**} {
 
 }
 }
+=======
+rules_version = '2';
+
+service cloud.firestore {
+match /databases/{database}/documents {
+
+```
+// Allow only authenticated users
+match /{document=**} {
+  allow read, write: if request.auth != null;
+}
+```
+
+}
+}
+>>>>>>> 23127b0e652a69d8715934675432e7a24291b259

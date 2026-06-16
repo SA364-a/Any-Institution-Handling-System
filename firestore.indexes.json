@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
 "indexes": [
 {
@@ -33,3 +34,40 @@
 ],
 "fieldOverrides": []
 }
+=======
+{
+"indexes": [
+{
+"collectionGroup": "notifications",
+"queryScope": "COLLECTION",
+"fields": [
+{
+"fieldPath": "createdAt",
+"order": "DESCENDING"
+}
+]
+},
+{
+"collectionGroup": "tasks",
+"queryScope": "COLLECTION",
+"fields": [
+{
+"fieldPath": "createdAt",
+"order": "DESCENDING"
+}
+]
+},
+{
+"collectionGroup": "attendance",
+"queryScope": "COLLECTION",
+"fields": [
+{
+"fieldPath": "date",
+"order": "DESCENDING"
+}
+]
+}
+],
+"fieldOverrides": []
+}
+>>>>>>> 23127b0e652a69d8715934675432e7a24291b259
